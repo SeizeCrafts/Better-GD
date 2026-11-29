@@ -1,0 +1,38 @@
+name: Build Geode Mod (All Platforms)
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build ${{ matrix.target }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - target: iOS
+            os: macos-latest
+          - target: macOS
+            os: macos-latest
+          - target: Windows
+            os: windows-latest
+          - target: Android64
+            os: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the mod
+        id: build
+        uses: geode-sdk/build-geode-mod@main
+        with:
+          target: ${{ matrix.target }}
+
+      - name: Upload .geode artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: OmniMod-${{ matrix.target }}
+          path: ${{ steps.build.outputs.build-output }}
