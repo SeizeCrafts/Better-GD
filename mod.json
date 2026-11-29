@@ -1,0 +1,66 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091",
+		"android": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "areskai2026.bettergd",
+	"name": "Better GD",
+	"developer":"Areskai2026",
+	"description": "Want a rated level? Want GD to be easier? Click Install!",
+	"settings": {
+		"coin-display": {
+			"name": "Coin Display & Attempts HUD",
+			"description": "Shows collected coins and attempts in the top right.",
+			"type": "bool",
+			"default": true
+		},
+		"noclip": {
+			"name": "Noclip",
+			"description": "Prevents dying to spikes and obstacles.",
+			"type": "bool",
+			"default": false
+		},
+		"safe-mode": {
+			"name": "Safe Mode",
+			"description": "Prevents saving progress while Noclip or Speedhack is active.",
+			"type": "bool",
+			"default": true
+		},
+		"speedhack": {
+			"name": "Speedhack",
+			"description": "Adjusts game speed (1.0 = normal).",
+			"type": "float",
+			"default": 1.0,
+			"min": 0.1,
+			"max": 5.0
+		},
+		"practice-music": {
+			"name": "Practice Music Hack",
+			"description": "Plays the normal level song in Practice Mode.",
+			"type": "bool",
+			"default": true
+		},
+		"icon-hack": {
+			"name": "Icon Bypass",
+			"description": "Unlocks all icons and colors in the garage.",
+			"type": "bool",
+			"default": true
+		},
+		"copy-hack": {
+			"name": "Copy Hack",
+			"description": "Lets you copy any online level without a password.",
+			"type": "bool",
+			"default": true
+		},
+		"editor-bypasses": {
+			"name": "Editor Verify Bypass",
+			"description": "Unlocks level verification in the editor.",
+			"type": "bool",
+			"default": true
+		}
+	}
+}
